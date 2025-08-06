@@ -1,0 +1,258 @@
+.topo {
+    background-color: #2c3e50;
+    height: fit-content;
+    display: flex;
+    align-items: center;
+    padding-right: 10px;
+}
+
+.img-topo {
+    width: 125px;
+}
+.body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serifs;
+}
+.text-topo {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-left: 30px;
+    font-size: 25px;
+    max-width: 550px;
+}
+
+.logo-iffar-topo {
+    width: 125px;
+    height: 155px;
+}
+
+.barra-endereco {
+    background-color: #7f8c8d;
+    min-height: 48px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.buttons {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    align-items: center;
+    margin-left: auto;
+    min-height: 170px;
+    width: auto;
+}
+
+
+.botones-superiores {
+    display: flex;
+    margin-left: auto;
+    right: 0;
+    gap: 10px;
+    height: 65px;
+    width: max-content;
+}
+
+#but-init,
+#mi-cuenta,
+#hablar-con,
+#An,
+#Raume,
+#Studienunterstutzung,
+#Bibliotheksnutzung,
+#belos {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    width: auto;
+    height: 45px;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 0px;
+    transition: 100ms ease-in-out;
+}
+
+.untere-Tasten {
+    display: flex;
+    margin-top: 40px;
+    margin-left: auto;
+    right: 0;
+    gap: 10px;
+    height: 65px;
+    width: max-content;
+}
+
+.painel-foto {
+    background-image: url(alunos.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+}
+
+.texto-foto {
+    height: 400px;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    padding: 10px 20px 5px 20px;
+    width: fit-content;
+    background: linear-gradient(to right, rgba(51, 51, 51), rgba(75, 75, 75, 0));
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.not-found {
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    padding-top: 25px;
+    background-color: rgb(255, 255, 255);
+    color: #000000;
+    height: 90px;
+    border: rgb(109, 131, 255) solid 2px;
+    border-radius: 10px;
+}
+
+.resultados-para {
+    padding-top: 20px;
+}
+.input_conta{
+    max-width: 250px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.campo-busca {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-left: 20px;
+    border-radius: 15px;
+    border: 0px solid white;
+    background-color: white;
+    height: 45px;
+    color: black;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.toporodapé{
+    background-color: #7f8c8d;
+    min-height: 48px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.baserodapé{
+    background-color: #2c3e50;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    padding-right: 10px;
+}
+
+.painel-busca {
+    padding-top: 10px;
+    background-color: #e7b900;
+    min-height: 400px;
+}
+
+.painel-duvidas {
+    align-items: center;
+    margin-left: auto;
+    right: 0;
+    padding: 0px;
+    background-color: #D9D9D9;
+    min-height: 400px;
+}
+
+.duvidas {
+    padding: 10px;
+    border-radius: 20px;
+    width: 100%;
+}
+
+.servicios-biblioteca {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.servicios-biblioteca h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.servicios-biblioteca .list-group-item {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    padding: 8px 0;
+    background-color: transparent;
+    border: none;
+}
+
+.interrogacion {
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 5%;
+    text-align: center;
+    height: 150px;
+    width: 150px;
+    font-size: 100px;
+    border-radius: 100%;
+    border: 5px double #2c3e50;
+}
+
+.text-interrogacion {
+    display: flex;
+    margin-left: auto;
+    margin-top: 5%;
+    padding: 10px;
+    width: fit-content;
+    height: fit-content;
+    border: 5px double #2c3e50;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+}
+
+.painel-horarios {
+    padding-top: 10px;
+    background-color: #F8F4EC;
+    min-height: 400px;
+}
+.card-body{
+    padding-top: 10px;
+}
+.paginacao {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 15px 0;
+}
+
+.paginacao .page-item {
+    list-style: none;
+}
+
+.paginacao .page-link {
+    color: white;
+    background-color: #2c3e50;
+    border: 1.5px solid #7f8c8d;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 18px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.paginacao .page-link:hover {
+    background-color: #7f8c8d;
+    color: #2c3e50;
+}
+
+.paginacao .active .page-link {
+    background-color: #e7b900;
+    color: black;
+    border-color: #e7b900;
+    cursor: default;
+}
+
+#nome-biblioteca {
+    font-size: 45px;
+}
